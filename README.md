@@ -7,7 +7,7 @@ Un agent RL décide chaque heure s'il faut chauffer le ballon d'eau chaude et ch
 | Tableau de bord (démo en ligne) | https://gianni2504-pilotage-tempo-rl.static.hf.space |
 | Code (ce dépôt) | https://github.com/Gianni-ai-tech/energie-rl |
 
-## Résultat (saison test sept. 2022 – août 2023, jamais vue pendant l'apprentissage)
+## Résultat (saison sept. 2022 – août 2023, réservée au test)
 
 | Pilote | Facture | vs thermostat | Solaire autoconsommé | Heures d'eau tiède |
 |---|---|---|---|---|
@@ -68,7 +68,7 @@ cd ../dashboard && streamlit run app.py
 - Ballon de 300 L à 3 kW (7 kWh utiles), pertes de 0,5 % par heure, sécurité du thermostat sous 1 kWh, identique pour tous les pilotes.
 - Batterie de 5 kWh / 2,5 kW, rendement de 95 % par sens. Le surplus solaire n'est pas rémunéré.
 - La couleur du lendemain est connue à partir de 11 h. Les prévisions solaires à 6 h et à 24 h sont supposées parfaites à l'entraînement (voir le test de robustesse ci-dessus).
-- La conso de 2006-2010 est rejouée sur le calendrier 2014-2023 : même semaine et même jour de la semaine.
+- La conso de 2006-2010 est rejouée sur le calendrier 2014-2023 : même semaine et même jour de la semaine, avec une année UCI qui tourne (2007, 2008, 2009). La saison test reprend donc les jours de 2007, déjà rejoués en 2016-2017 et 2019-2020 : le test change la météo, le solaire et les couleurs Tempo, pas les habitudes du foyer.
 - Découpage : apprentissage sur les saisons 2014-2015 à 2020-2021, choix du modèle sur 2021-2022, test sur 2022-2023.
 
 Projet Jedha Data Science & Engineering Fullstack, bloc 6 (direction de projet data) – Gianni Murru.
