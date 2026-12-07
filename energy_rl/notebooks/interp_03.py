@@ -5,7 +5,7 @@ INTERP = {
 - **Ce qui a débloqué la situation : la durée, pas la prévision.** J'avais attribué le progrès à la prévision solaire du lendemain, ajoutée au même moment. Le contrôle de la section 5 le dément : entraîné exactement pareil sans cette prévision, l'agent décroche de l'expert après 650 000 heures et atteint 1 107 € en validation. L'essai précédent sans elle, avec les mêmes réglages, avait été arrêté à 350 000 heures, juste avant. La prévision a peut-être accéléré l'apprentissage (décrochage dès 300 000 heures), mais elle n'explique pas le résultat.
 - **Pourquoi la courbe est bruitée :** le score est celui d'une saison entière, et une petite modification de la politique déplace des centaines de décisions. On garde le meilleur modèle sur la validation.""",
 
-"resultat": """**Lecture (saison test 2022-2023, jamais vue).**
+"resultat": """**Lecture (saison 2022-2023, réservée au test).**
 
 | Pilote | Facture | vs thermostat | vs contacteur HC | vs règle experte |
 |---|---|---|---|---|
@@ -41,7 +41,7 @@ INTERP = {
 - **Une seule maison, une seule saison test :** le gain de 8,5 € est trop petit pour être affirmé avec certitude. Il faudrait tester sur d'autres foyers.
 - **Prévision solaire :** l'agent a été entraîné avec une prévision parfaite, mais il n'en dépend presque pas (section 5). Sans aucune prévision météo, il fait encore mieux que la règle experte.
 - **Simulateur simplifié :** pertes du ballon proportionnelles, rendement de batterie fixe, pas de vieillissement.
-- **Décalage de dates :** la conso de 2006-2010 est rejouée sur le calendrier 2014-2023.
+- **Décalage de dates et profils réutilisés :** la conso de 2006-2010 est rejouée sur le calendrier 2014-2023. Les 9 saisons reprennent 3 années UCI : la saison test rejoue les jours de 2007, déjà vus en apprentissage (2016-2017, 2019-2020). Le test mesure donc la robustesse à une météo, un solaire et des couleurs Tempo nouveaux, pas à un nouveau foyer.
 
 **Pistes.**
 1. Réentraîner avec l'interdiction de chauffer en heure pleine rouge (contrainte apprise, pas plaquée).
