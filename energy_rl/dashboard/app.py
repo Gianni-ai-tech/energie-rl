@@ -29,7 +29,7 @@ tr, bl = charger()
 
 st.title("Pilotage d'un chauffe-eau et d'une batterie au tarif Tempo")
 st.caption("Maison de Sceaux (données UCI / EDF R&D), 3 kWc solaire (PVGIS), couleurs Tempo réelles, "
-           "grille TTC au 1er août 2026. Saison test sept. 2022 – août 2023, jamais vue par l'agent pendant l'apprentissage.")
+           "grille TTC au 1er août 2026. Saison test sept. 2022 – août 2023, réservée au test : météo, solaire et couleurs Tempo nouveaux, mais profils de consommation de 2007 déjà rejoués pendant l'apprentissage.")
 
 # ---------- bilan annuel ----------
 st.subheader("Sur toute la saison test")
